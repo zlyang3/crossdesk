@@ -28,6 +28,14 @@
   <a href="https://trendshift.io/repositories/17514?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-17514" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/17514/monthly?language=C%2B%2B" alt="kunkundi%2Fcrossdesk | Trendshift" width="250" height="55"/></a>
 </p>
 
+## Upstream contributions from this fork
+
+Tested CrossDesk's Android APK on a HarmonyOS tablet with an external mouse while controlling Windows 11.
+
+- **Fullscreen edge gestures:** Fixed accidental system Back gestures during edge drags. [PR #690](https://github.com/kunkundi/crossdesk/pull/690) was merged into upstream `dev`.
+- **Mouse middle button:** Captured input events and proposed a compatibility mapping. The maintainer [credited the proposal](https://github.com/kunkundi/crossdesk/pull/692#issuecomment-7708730768) when adding upstream support.
+- **Mouse wheel:** Reproduced and logged the synthetic swipe behavior and submitted [a candidate patch](https://github.com/kunkundi/crossdesk/pull/691). Upstream merged [a separate fix in PR #867](https://github.com/kunkundi/crossdesk/pull/867).
+
 ## Special Sponsors
 
 <table border="1">
